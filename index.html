@@ -1,0 +1,255 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CareConnect | AI Hospital Assistant</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="brand">
+            <div class="brand-icon">✚</div>
+            <div>
+                <h2>CareConnect</h2>
+                <p>Healthcare Assistant</p>
+            </div>
+        </div>
+
+        <div class="sidebar-heading">MAIN MENU</div>
+
+        <nav class="navigation">
+            <a href="#" class="nav-item active">⌂ Dashboard</a>
+            <a href="#departments" class="nav-item">✚ Departments</a>
+            <a href="#assistant" class="nav-item">✉ AI Assistant</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <div class="help-card">
+                <h3>Need Assistance?</h3>
+                <p>Our hospital information assistant is here to help.</p>
+            </div>
+
+            <p class="sidebar-footer">CareConnect AI Project</p>
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <!-- TOPBAR -->
+        <header class="topbar">
+
+            <div>
+                <h3>Hospital Information Center</h3>
+                <p>Welcome to CareConnect</p>
+            </div>
+
+            <div class="online-status">
+                <span class="status-dot"></span>
+                Assistant Online
+            </div>
+
+        </header>
+
+
+        <!-- WELCOME SECTION -->
+        <section class="welcome-banner">
+
+            <div>
+                <span class="welcome-tag">YOUR DIGITAL HEALTHCARE GUIDE</span>
+
+                <h1>How can we help you today?</h1>
+
+                <p>
+                    Get quick information about hospital services,
+                    departments, appointments and general enquiries
+                    through our AI-powered assistant.
+                </p>
+
+                <a href="#assistant" class="primary-link">
+                    Chat with AI Assistant →
+                </a>
+            </div>
+
+            <div class="banner-symbol">✚</div>
+
+        </section>
+
+
+        <!-- STATISTICS -->
+        <section class="stats-grid">
+
+            <div class="stat-card">
+                <span>✚</span>
+                <h2>06</h2>
+                <p>Departments</p>
+            </div>
+
+            <div class="stat-card">
+                <span>❓</span>
+                <h2>12+</h2>
+                <p>FAQ Topics</p>
+            </div>
+
+            <div class="stat-card">
+                <span>◉</span>
+                <h2>24/7</h2>
+                <p>Digital Access</p>
+            </div>
+
+        </section>
+
+
+        <!-- DEPARTMENTS -->
+        <section class="departments-section" id="departments">
+
+            <div class="section-heading">
+                <div>
+                    <h2>Our Departments</h2>
+                    <p>Explore the available hospital departments.</p>
+                </div>
+            </div>
+
+            <div class="department-grid">
+
+                <div class="department-card">
+                    <span>♡</span>
+                    <h3>Cardiology</h3>
+                    <p>Heart and cardiovascular information.</p>
+                </div>
+
+                <div class="department-card">
+                    <span>✧</span>
+                    <h3>Neurology</h3>
+                    <p>Brain and nervous system services.</p>
+                </div>
+
+                <div class="department-card">
+                    <span>✚</span>
+                    <h3>Orthopedics</h3>
+                    <p>Bone and joint care information.</p>
+                </div>
+
+                <div class="department-card">
+                    <span>♧</span>
+                    <h3>Pediatrics</h3>
+                    <p>Children's healthcare information.</p>
+                </div>
+
+                <div class="department-card">
+                    <span>✿</span>
+                    <h3>Dermatology</h3>
+                    <p>Skin and hair care information.</p>
+                </div>
+
+                <div class="department-card">
+                    <span>✚</span>
+                    <h3>General Medicine</h3>
+                    <p>General healthcare information.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- AI CHATBOT -->
+        <section class="assistant-section" id="assistant">
+
+            <div class="assistant-heading">
+                <div class="assistant-avatar">✚</div>
+
+                <div>
+                    <h2>CareConnect AI Assistant</h2>
+                    <p>Hospital information and FAQ support</p>
+                </div>
+
+                <span class="assistant-badge">AI POWERED</span>
+            </div>
+
+
+            <div class="chat-welcome">
+                <h3>Hello! Welcome to CareConnect 👋</h3>
+
+                <p>
+                    I'm your virtual hospital information assistant.
+                    Ask me about departments, appointments,
+                    visiting hours and hospital services.
+                </p>
+            </div>
+
+
+            <h4 class="suggestion-title">POPULAR QUESTIONS</h4>
+
+            <div class="suggestion-buttons">
+
+                <button class="suggestion">
+                    What are the hospital visiting hours?
+                </button>
+
+                <button class="suggestion">
+                    How can I book an appointment?
+                </button>
+
+                <button class="suggestion">
+                    What departments are available?
+                </button>
+
+                <button class="suggestion">
+                    Does the hospital have an emergency department?
+                </button>
+
+            </div>
+
+
+            <div id="chatMessages" class="chat-messages">
+            </div>
+
+
+            <div class="chat-input-area">
+
+                <input
+                    type="text"
+                    id="userInput"
+                    placeholder="Ask your hospital-related question..."
+                    autocomplete="off"
+                >
+
+                <button id="sendButton">Send ➤</button>
+
+            </div>
+
+            <p class="disclaimer">
+                This AI assistant provides general hospital information only.
+                It does not diagnose medical conditions or replace professional
+                medical advice. For emergencies, contact local emergency services.
+            </p>
+
+        </section>
+
+
+        <footer class="footer">
+            © 2026 CareConnect | AI Hospital FAQ Chatbot | Demonstration Project
+        </footer>
+
+    </main>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

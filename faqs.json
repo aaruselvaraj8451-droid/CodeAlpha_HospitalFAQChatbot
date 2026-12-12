@@ -1,0 +1,51 @@
+
+[
+    {
+        "question": "What are the hospital visiting hours?",
+        "answer": "Our sample hospital visiting hours are from 10:00 AM to 12:00 PM and 4:00 PM to 7:00 PM."
+    },
+    {
+        "question": "How can I book an appointment?",
+        "answer": "You can book an appointment through the hospital reception or the online appointment portal."
+    },
+    {
+        "question": "What departments are available?",
+        "answer": "Our sample hospital offers Cardiology, Neurology, Orthopedics, Pediatrics, Dermatology and General Medicine."
+    },
+    {
+        "question": "Does the hospital have an emergency department?",
+        "answer": "This sample hospital provides an emergency department. For a real emergency, contact local emergency services immediately."
+    },
+    {
+        "question": "What documents are required for admission?",
+        "answer": "Generally, patients may need an identity document, previous medical records and relevant insurance documents. Please confirm requirements with hospital staff."
+    },
+    {
+        "question": "Where is the hospital located?",
+        "answer": "Please contact the hospital reception for the hospital's address and directions."
+    },
+    {
+        "question": "How can I contact the hospital?",
+        "answer": "You can contact the hospital through its official reception telephone number or website."
+    },
+    {
+        "question": "Does the hospital accept health insurance?",
+        "answer": "Insurance acceptance depends on the hospital's agreements with insurance providers. Please confirm with the billing department."
+    },
+    {
+        "question": "Is ambulance service available?",
+        "answer": "Please contact the hospital directly to confirm ambulance availability."
+    },
+    {
+        "question": "How can I get my medical reports?",
+        "answer": "You can request medical reports from the hospital's medical records department."
+    },
+    {
+        "question": "Is there a pharmacy in the hospital?",
+        "answer": "Please contact the hospital reception to confirm pharmacy availability and operating hours."
+    },
+    {
+        "question": "Can I cancel my appointment?",
+        "answer": "Please contact the appointment desk to cancel or reschedule your booking."
+    }
+]
